@@ -1,0 +1,11 @@
+/* Karton naloga iz blazor odbijenica: tabela u jednom redu, puni tekst u "View Table" */
+.cooked .d-wrap[data-wrap="karton-naloga"] th,
+.cooked .d-wrap[data-wrap="karton-naloga"] td {
+  white-space: nowrap;
+}
+.cooked .d-wrap[data-wrap="karton-naloga"] td:first-child,
+.cooked .d-wrap[data-wrap="karton-naloga"] td:last-child {
+  max-width: 220px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
